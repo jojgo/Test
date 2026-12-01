@@ -1,5 +1,4 @@
-# Joshua Kenney
-# Student number: 30275827
+
 
 #
 # Render a tune represented using ABC notation.
